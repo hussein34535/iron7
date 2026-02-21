@@ -1,0 +1,14 @@
+<entries>
+<entry name="!!TUTORIAL_TEXT_B1">أهلاً بك في رمال الحديد! المس زر المعركة أدناه وادخل الخريطة لنبدأ.</entry>
+<entry name="!!TUTORIAL_TEXT_B2">إذاً تريد لعب رمال الحديد؟ لقد اتخذت القرار الصحيح! إنها معقدة للغاية وهذا هو سبب جودتها. الآن ضع ذلك الشيء هناك.</entry>
+<entry name="!!TUTORIAL_TEXT_H1">المس أيقونة "باني الدكة" لنتعلم كيفية إضافة بطاقة جديدة!</entry>
+<entry name="!!TUTORIAL_TEXT_A33">لقد حصلت على بطاقة بطل جديدة! اذهب إلى مدير الدكة لتغيير الأبطال.</entry>
+<entry name="!!TUTORIAL_TEXT_A34">لقد ارتفع مستوى بطاقة بطلك! هذا يعني أن صحة بطل قد زادت وحجم الدكة زاد لتتمكن من وضع بطاقات أكثر!</entry>
+<entry name="!!TUTORIAL_TEXT_I0">لقد فتحت مهمة جديدة! المس زر خريطة المعركة!</entry>
+  <entry name="!!FACTION_SOLAR">Solar</entry>
+  <entry name="!!FACTION_AETHER">Aether</entry>
+  <entry name="!!FACTION_BIOLUME">Biolume</entry>
+  <entry name="!!FACTION_IRON">Iron</entry>
+  <entry name="!!FACTION_OVERGROWTH">Overgrowth</entry>
+  <entry name="!!FACTION_COREALLOY">Core Alloy</entry>
+</entries>

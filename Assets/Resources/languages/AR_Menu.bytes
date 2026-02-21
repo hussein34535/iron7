@@ -1,0 +1,28 @@
+<entries>
+<entry name="!!F_0_SINGLEPLAYER">المهام</entry>
+<entry name="!!F_0_MULTIPLAYER">رمال الحديد</entry>
+<entry name="!!F_0_LEADERBOARDS">لوائح المتصدرين</entry>
+<entry name="!!A_0_SCREENNAME">إعدادات</entry>
+<entry name="!!BUTTON_ON">تشغيل</entry>
+<entry name="!!BUTTON_OFF">إيقاف</entry>
+<entry name="!!A_8_VERSION">الإصدار: &lt;Val&gt;</entry>
+<entry name="!!A_8_SERVER">الخادم: &lt;Val&gt;</entry>
+<entry name="!!E_3_BUTTONFUSE">صنع</entry>
+<entry name="!!C_0_SELLCARDS">بيع البطاقات</entry>
+<entry name="!!C_0_CARDBOX">صندوق البطاقات</entry>
+<entry name="!!A_1_MUSICCONTROL">الموسيقى</entry>
+<entry name="!!A_1_NOTIFICATIONS">الإشعارات</entry>
+<entry name="!!A_4_CUSTOMERSERVICE">خدمة العملاء</entry>
+<entry name="!!ATTACK">هجوم</entry>
+<entry name="!!LEVEL">المستوى</entry>
+<entry name="!!BUTTON_DONE">تم</entry>
+<entry name="!!BUTTON_CANCEL">إلغاء</entry>
+<entry name="!!BUTTON_CONFIRM">تأكيد</entry>
+<entry name="!!FORMAT_DOWNLOADING_ASSETS">جاري تحميل الملفات... ({0}%)</entry>
+  <entry name="!!FACTION_SOLAR">Solar</entry>
+  <entry name="!!FACTION_AETHER">Aether</entry>
+  <entry name="!!FACTION_BIOLUME">Biolume</entry>
+  <entry name="!!FACTION_IRON">Iron</entry>
+  <entry name="!!FACTION_OVERGROWTH">Overgrowth</entry>
+  <entry name="!!FACTION_COREALLOY">Core Alloy</entry>
+</entries>

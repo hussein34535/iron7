@@ -1,0 +1,7 @@
+[
+	{"Faction":"Solar","Strong1":"Aether","Bonus":"0"},
+	{"Faction":"Aether","Strong1":"Biolume","Bonus":"0"},
+	{"Faction":"Iron","Strong1":"Solar","Bonus":"0"},
+	{"Faction":"Biolume","Strong1":"Overgrowth","Bonus":"0"},
+	{"Faction":"Overgrowth","Strong1":"Iron","Bonus":"0"}
+]

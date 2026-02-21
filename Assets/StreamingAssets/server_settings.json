@@ -1,0 +1,5 @@
+{
+    "type": "server_settings",
+    "server_url": "http://cardwars.retroretreat.net/",
+    "firebase_rtdb_url": "https://iron7-6981d-default-rtdb.firebaseio.com"
+}

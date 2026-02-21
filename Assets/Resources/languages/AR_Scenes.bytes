@@ -1,0 +1,32 @@
+<entries>
+<entry name="!!LEVEL_UP_HEADER">ارتقاء في المستوى!</entry>
+<entry name="!!BS_M_12_HEADER">انتصار!</entry>
+<entry name="!!BS_M_9_HEADER">لقد خسرت!</entry>
+<entry name="!!DM_STATS_HEROES">الأبطال</entry>
+<entry name="!!DM_BUTTON_LANDSCAPES">التضاريس</entry>
+<entry name="!!DM_BUTTON_SPELLS">التعاويذ</entry>
+<entry name="!!DM_BUTTON_CREATURES">المخلوقات</entry>
+<entry name="!!DM_BUTTON_BUILDINGS">المباني</entry>
+<entry name="!!BS_A_1_BATTLE">معركة!</entry>
+<entry name="!!BS_N_1_MAP">الخريطة</entry>
+<entry name="!!BS_Q_12_HEADER">هل تريد الاستسلام؟</entry>
+<entry name="!!BS_Q_12_DESC">مهلاً! هل أنت متأكد من رغبتك في الاستسلام؟ سوف نُهزم!</entry>
+<entry name="!!BUTTON_YES">نعم</entry>
+<entry name="!!BUTTON_NO">لا</entry>
+<entry name="!!BUTTON_CONTINUE">استمرار</entry>
+<entry name="!!BUTTON_OK">موافق</entry>
+<entry name="!!BS_M_3_COINS">العملات</entry>
+<entry name="!!BS_M_3_XP">الخبرة</entry>
+<entry name="!!BS_M_9_GEMS">لديك {0} جوهرة سحرية.</entry>
+<entry name="!!QM_E_NOSTAMINA">لقد نفدت القلوب! هل تريد ملء طاقتك مقابل جوهرة واحدة؟</entry>
+<entry name="!!DM_BUTTON_EDITDECK">تعديل الدكة</entry>
+<entry name="!!DM_B_5_TITLE">خيارات الفرز</entry>
+<entry name="!!DM_B_4_TITLE">اختر بطلاً</entry>
+<entry name="!!QM_H_NEWREGION">تم فتح منطقة جديدة!</entry>
+  <entry name="!!FACTION_SOLAR">Solar</entry>
+  <entry name="!!FACTION_AETHER">Aether</entry>
+  <entry name="!!FACTION_BIOLUME">Biolume</entry>
+  <entry name="!!FACTION_IRON">Iron</entry>
+  <entry name="!!FACTION_OVERGROWTH">Overgrowth</entry>
+  <entry name="!!FACTION_COREALLOY">Core Alloy</entry>
+</entries>
