@@ -106,6 +106,24 @@ public class GameDataScript : MonoBehaviour
 			return;
 		}
 		Timer += Time.deltaTime;
+		// Aether Regeneration Logic (Real-Time Replace for Turn Points)
+		if (!BattleManagerScript.GetInstance().BattlePaused)
+		{
+			for (int i = 0; i < 2; i++)
+			{
+				if (GameInstance.CurrentAether[i] < 10f)
+				{
+					GameInstance.CurrentAether[i] += GameInstance.AetherRegenRate * Time.deltaTime;
+					if (GameInstance.CurrentAether[i] > 10f)
+					{
+						GameInstance.CurrentAether[i] = 10f;
+					}
+					// Sync with MagicPoints for legacy UI compatibility until fully replaced
+					GameInstance.SetMagicPoints((PlayerType)i, (int)GameInstance.CurrentAether[i]);
+				}
+			}
+		}
+
 		if (Timer > 1f && (phaseMgr.Phase == BattlePhase.P1Setup || phaseMgr.Phase == BattlePhase.P1Battle || phaseMgr.Phase == BattlePhase.P2Setup || phaseMgr.Phase == BattlePhase.P2Battle))
 		{
 			if (GameInstance.GetHealth(PlayerType.User) <= 0)

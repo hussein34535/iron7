@@ -55,6 +55,10 @@ public class GameState
 
 	private int[] MagicPoints = new int[2];
 
+	public float[] CurrentAether = new float[2];
+
+	public float AetherRegenRate = 0.5f;
+
 	private int[] BonusPoints = new int[2];
 
 	private int[] SpellPoints = new int[2];
@@ -463,11 +467,14 @@ public class GameState
 			FloopCountTurn[i] = 0;
 			FloopCountGame[i] = 0;
 			MagicPoints[i] = 0;
+			CurrentAether[i] = 0f;
 			CharacterFXList[i].Clear();
 		}
 		ResetAreaModifiers();
 		ResetExtraMagicPoints();
 		CurrentMagicPoints = ParametersManager.Instance.Starting_Magic_Points;
+		CurrentAether[0] = CurrentMagicPoints;
+		CurrentAether[1] = CurrentMagicPoints;
 		QuestConditionManager.Instance.ResetStats();
 	}
 
